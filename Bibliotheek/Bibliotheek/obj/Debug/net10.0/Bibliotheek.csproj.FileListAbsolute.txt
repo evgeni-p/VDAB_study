@@ -1,0 +1,14 @@
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\bin\Debug\net10.0\Bibliotheek.exe
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\bin\Debug\net10.0\Bibliotheek.deps.json
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\bin\Debug\net10.0\Bibliotheek.runtimeconfig.json
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\bin\Debug\net10.0\Bibliotheek.dll
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\bin\Debug\net10.0\Bibliotheek.pdb
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\Bibliotheek.GeneratedMSBuildEditorConfig.editorconfig
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\Bibliotheek.AssemblyInfoInputs.cache
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\Bibliotheek.AssemblyInfo.cs
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\Bibliotheek.csproj.CoreCompileInputs.cache
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\Bibliotheek.dll
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\refint\Bibliotheek.dll
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\Bibliotheek.pdb
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\Bibliotheek.genruntimeconfig.cache
+F:\VDAB oefeningen\Bibliotheek\Bibliotheek\obj\Debug\net10.0\ref\Bibliotheek.dll
